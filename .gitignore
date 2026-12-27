@@ -1,0 +1,16 @@
+# Compiled executable
+/toolkit
+
+# Runtime logs
+/toolkit.log
+/operation_log.txt
+
+# Temporary/demo files created while testing
+/test.txt
+/copy.txt
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
