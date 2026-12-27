@@ -77,6 +77,9 @@ The executable (`toolkit`) and runtime logs are generated locally and are intent
 - The sample `StudentRecords` files are demonstration data, not real student records.
 - No screenshots are included in this repository yet. Add genuine terminal screenshots after capturing them from your Linux environment; do not use placeholder or fabricated output images.
 
-## Authoring and academic context
+## Academic Context
 
-Developed as an Operating Systems major project for academic learning and demonstration. The project report is not included in this public repository because the downloaded copy contains student identifiers and unfilled screenshot placeholders. A privacy-reviewed, completed version can be added separately if required.
+This project was developed as a university-level Operating Systems major assignment to demonstrate practical understanding of Linux system administration, process management, and fundamental Linux system calls.
+
+**Course:** Operating Systems  
+**Project:** Linux System Administration and Process Management Toolkit
